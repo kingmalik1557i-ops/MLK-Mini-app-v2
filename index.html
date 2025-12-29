@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MLK Mining</title>
+<style>
+    /* General */
+    * { box-sizing: border-box; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; }
+    body {
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        color: #fff;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    header {
+        width: 100%;
+        padding: 15px;
+        background: rgba(0,0,0,0.3);
+        text-align: center;
+        font-size: 1.8em;
+        font-weight: bold;
+        letter-spacing: 1px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    header .user-info { font-size: 0.9em; text-align: right; }
+    main {
+        flex: 1;
+        width: 90%;
+        max-width: 500px;
+        margin-top: 20px;
+    }
+    .points-card {
+        background: rgba(255,255,255,0.1);
+        padding: 20px;
+        border-radius: 12px;
+        text-align: center;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    .points-card h2 { font-size: 2em; margin-bottom: 10px; }
+    .tasks {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .task-card {
+        background: rgba(255,255,255,0.1);
+        border-radius: 12px;
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: transform 0.2s;
+        cursor: pointer;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .task-card:hover { transform: scale(1.03); }
+    .task-card .task-name { font-size: 1.1em; }
+    .task-card button {
+        background: #ffd700;
+        color: #000;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 8px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+    .task-card button:hover { background: #ffbf00; }
+    footer {
+        padding: 10px;
+        font-size: 0.8em;
+        text-align: center;
+        color: #ccc;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <span>⛏️ MLK Mining</span>
+    <div class="user-info">
+        Username: <span id="username">Unknown</span><br>
+        Points: <span id="points">0</span>
+    </div>
+</header>
+
+<main>
+    <div class="points-card">
+        <h2>Points: <span id="main-points">0</span></h2>
+        <p>Complete tasks below to earn more points!</p>
+    </div>
+
+    <div class="tasks">
+        <div class="task-card">
+            <span class="task-name">Daily Check-in</span>
+            <button onclick="alert('Checked in! Points will update soon.')">Check-in</button>
+        </div>
+        <div class="task-card">
+            <span class="task-name">Follow Social Media</span>
+            <button onclick="alert('Thanks for following!')">Follow</button>
+        </div>
+        <div class="task-card">
+            <span class="task-name">Referral Points</span>
+            <button onclick="alert('Share your referral link!')">Refer</button>
+        </div>
+    </div>
+</main>
+
+<footer>
+    Powered by MLK Mining
+</footer>
+
+</body>
+</html>
